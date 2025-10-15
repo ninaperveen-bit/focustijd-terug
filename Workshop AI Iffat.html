@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explodeert jouw inbox voordat je je koffie op hebt? Niet meer!</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <!-- Chosen Palette: Professional Indigo/Purple -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #FAFAFA; /* Nieuw Licht Grijs/Wit */
+            color: #1F2937; /* Nieuwe Donkere Tekst */
+        }
+        .bg-accent { background-color: #6D28D9; } /* Diep Paars Accent */
+        .bg-primary { background-color: #D5E0F4; } /* Licht Kalmerend Blauw/Paars */
+        .text-accent { color: #6D28D9; }
+        .text-primary { color: #D5E0F4; }
+        .hero-gradient {
+            background: linear-gradient(180deg, #FAFAFA 0%, #EFF4FF 100%);
+        }
+        .btn-primary {
+            background-color: #6D28D9;
+            color: white;
+            transition: background-color 0.3s ease;
+        }
+        .btn-primary:hover {
+            background-color: #5821ad;
+        }
+        .section-title {
+            font-weight: 800;
+            font-size: 2.25rem; /* text-4xl */
+            letter-spacing: -0.025em;
+        }
+        .bio-card {
+            border-left: 5px solid #6D28D9; /* Paarse rand voor nadruk */
+        }
+        .strikethrough-text {
+            text-decoration: line-through;
+            opacity: 0.6;
+            margin-right: 0.5rem;
+        }
+        .use-case-card {
+            background-color: #F8F8FF; /* Zeer licht paars/lavendel voor zacht accent */
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header / Navigatie -->
+    <header class="bg-white/80 backdrop-blur-md sticky top-0 z-50 shadow-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-xl font-bold text-gray-800">Code to Change</h1>
+            <a href="https://codetochange.eu/sign-up-for-build-your-own-chatbot-workshop/" target="_blank" class="btn-primary font-bold py-2 px-6 rounded-lg text-sm">
+                Meld Je Nu Aan
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Sectie (Aangepast: Afbeelding verwijderd) -->
+    <main class="container mx-auto px-6">
+        <section class="text-center py-16 lg:py-24 hero-gradient rounded-b-3xl">
+            <!-- Lay-out aangepast naar een gecentreerde kolom -->
+            <div class="max-w-4xl mx-auto text-center">
+                <!-- Tekst Kolom -->
+                <div>
+                    <!-- Alignment aangepast naar center voor de volledige breedte -->
+                    <h2 class="text-4xl md:text-6xl font-extrabold tracking-tighter mb-4">Explodeert jouw inbox voordat je je koffie op hebt? Niet meer!</h2>
+                    <p class="text-lg md:text-xl text-gray-600 mb-8">Bouw je eigen AI-assistent in slechts een halve dag (zonder coding skills). Krijg eindelijk controle over je inbox, rapporten en meetings—en win je focustijd terug.</p>
+                    <a href="https://codetochange.eu/sign-up-for-build-your-own-chatbot-workshop/" target="_blank" class="btn-primary text-lg font-bold py-4 px-10 rounded-lg inline-block">
+                        Ja! Ik Wil Mijn Focustijd Nu Terug
+                    </a>
+                    <p class="text-sm text-gray-500 mt-4">Volgende workshop: november. Beperkt aantal plaatsen beschikbaar.</p>
+                </div>
+                <!-- Afbeelding Kolom verwijderd -->
+            </div>
+        </section>
+
+        <!-- Probleem Sectie -->
+        <section class="py-20">
+            <div class="text-center max-w-3xl mx-auto">
+                <p class="text-accent font-semibold">DE DAGELIJKSE SLEUR</p>
+                <h3 class="section-title mt-2 mb-4">Zit Je Vast in de Sleur van "Niet-Productieve Taken"?</h3>
+                <p class="text-gray-600 text-lg">Elke dag hetzelfde verhaal: je inbox explodeert voordat je je koffie op hebt. Je besteedt uren aan het doorzoeken van lange rapporten en eindeloze e-mailketens, alleen maar om die ene taak te vinden die je aandacht nodig heeft. Dit is niet alleen inefficiënt; het vreet je energie op en doodt je focus op het werk dat er echt toe doet.</p>
+            </div>
+            
+            <div class="mt-16 grid md:grid-cols-2 gap-8 items-center">
+                <div class="bg-white p-8 rounded-2xl shadow-lg">
+                    <h4 class="text-2xl font-bold mb-4">Dit is Hoe Je Dag Er Nu Uitziet</h4>
+                    <p class="text-gray-600 mb-6">Je week is een waas van administratieve overhead. De tijd voor waardevol, strategisch werk krimpt. Dit is de realiteit van informatie-overload.</p>
+                    <ul class="space-y-3 text-gray-700">
+                        <li class="flex items-start"><span class="text-accent mr-3">❌</span> Handmatig 50+ e-mails sorteren elke ochtend.</li>
+                        <li class="flex items-start"><span class="text-accent mr-3">❌</span> Lange beleidsdocumenten en rapporten lezen om de belangrijkste conclusies te vinden.</li>
+                        <li class="flex items-start"><span class="text-accent mr-3">❌</span> Het beantwoorden van dezelfde terugkerende vragen van leads of collega's.</li>
+                         <li class="flex items-start"><span class="text-accent mr-3">❌</span> Je constant achter de feiten aan voelen lopen en reactief zijn, nooit proactief.</li>
+                    </ul>
+                </div>
+                 <div class="chart-container-wrapper">
+                    <!-- De chart wordt hier getekend -->
+                    <div class="chart-container relative w-full max-w-sm mx-auto h-72 md:h-80">
+                        <canvas id="timeSplitChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Oplossingen Sectie: Rolspecifieke Use Cases -->
+        <section class="py-20 bg-white rounded-3xl shadow-xl">
+             <div class="text-center max-w-3xl mx-auto mb-12">
+                <p class="text-accent font-semibold">JOUW PERSOONLIJKE AI ASSISTENT</p>
+                <h3 class="section-title mt-2 mb-4">Dit is Voor Jou, Of Je Nu Een Bedrijf Opschaalt of Een Team Beheert.</h3>
+                <p class="text-gray-600 text-lg">In deze workshop leer je niet alleen over AI—je bouwt een "digitale tweeling", getraind op *jouw* kennis om *jouw* specifieke problemen op te lossen. Dit is wat je AI-assistent direct voor je kan doen.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Voor Ondernemers - Licht Paars Accent -->
+                <div class="border border-gray-200 p-8 rounded-2xl use-case-card">
+                    <h4 class="text-2xl font-bold mb-3">Voor de Ondernemer & Coach</h4>
+                    <p class="text-gray-600 mb-4">Stop met het verspillen van tijd aan ongekwalificeerde leads. Je AI fungeert 24/7 als Sales Assistent om nieuwe klanten te pre-kwalificeren terwijl jij slaapt.</p>
+                    <p class="font-semibold text-gray-800">Jouw AI Bot Idee: De "24/7 Klant Magneet"</p>
+                </div>
+                <!-- Voor Overheidsfunctionarissen - Licht Paars Accent -->
+                <div class="border border-gray-200 p-8 rounded-2xl use-case-card">
+                    <h4 class="text-2xl font-bold mb-3">Voor de Overheidsfunctionaris (o.a. Gemeente)</h4>
+                    <p class="text-gray-600 mb-4">Extraheer direct cruciale actiepunten, budgetimplicaties en vervolgstappen uit lange beleidsdocumenten en notulen van vergaderingen.</p>
+                    <p class="font-semibold text-gray-800">Jouw AI Bot Idee: De "Directe Beleid Samenvatter"</p>
+                </div>
+                <!-- Voor HR Managers - Licht Paars Accent -->
+                <div class="border border-gray-200 p-8 rounded-2xl use-case-card">
+                    <h4 class="text-2xl font-bold mb-3">Voor de HR Manager</h4>
+                    <p class="text-gray-600 mb-4">Laat je AI dezelfde terugkerende vragen over vakantiedagen of bedrijfsbeleid beantwoorden, waardoor je team tijd overhoudt voor complexe menselijke kwesties.</p>
+                    <p class="font-semibold text-gray-800">Jouw AI Bot Idee: De "Eerste Lijn van Verdediging" HR Bot</p>
+                </div>
+            </div>
+
+            <!-- Discrete link voor vragen over AI-bot ideeën -->
+            <div class="text-center mt-10 text-gray-500 text-sm">
+                <p>
+                    Heb je een specifiek AI-bot idee en wil je weten of dit realiseerbaar is? 
+                    <a href="https://www.codetochange.org/contact/" target="_blank" class="text-accent hover:underline font-medium">Stel je vraag hier aan Code to Change.</a>
+                </p>
+            </div>
+        </section>
+
+        <!-- Trainer / Founder Sectie (Aangepast: Afbeelding verwijderd) -->
+        <section class="py-20 bg-primary/30 rounded-3xl">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <p class="text-accent font-semibold">DE TRAINER</p>
+                <h3 class="section-title mt-2 mb-4">Leer Direct van de Founder van The Code to Change</h3>
+                <p class="text-gray-600 text-lg">Deze workshop wordt gegeven door Iffat Rose Gill (CEO en Founder) en een ervaren collega-trainer. Iffat brengt haar jarenlange expertise in sociale innovatie en digitale strategie naar de publieke en private sector.</p>
+            </div>
+            
+            <!-- Lay-out aangepast; flex-classes en afbeelding verwijderd -->
+            <div class="max-w-4xl mx-auto p-8 bg-white rounded-2xl shadow-xl bio-card">
+                <!-- Bio Tekst -->
+                <div>
+                    <h4 class="text-2xl font-bold text-gray-800">Iffat Rose Gill</h4>
+                    <p class="text-accent font-semibold mb-4">CEO & Founder, The Code to Change</p>
+                    <p class="text-gray-700">Iffat Rose Gill is een social innovator, digitaal strateeg en wereldwijd erkende leider op het gebied van digitale inclusie voor vrouwen. Met een opmerkelijke staat van dienst heeft ze impactvolle programma's, initiatieven en partnerschappen opgezet om het tekort aan geschoolde arbeidskrachten aan te pakken en vrouwen in leidinggevende functies in de technologie te empoweren.</p>
+                    <p class="text-gray-700 mt-3">Onder haar leiding heeft The Code to Change de levens van bijna 15.000 vrouwen in Europa en Azië veranderd via digitale trainingen. Iffat's uitstekende werk heeft haar een nominatie voor de prestigieuze UNESCO Prize for Girls and Women’s Education opgeleverd, en ze pleit actief voor gendergelijkheid en het dichten van de kenniskloof op het wereldtoneel. Haar onwankelbare toewijding effent de weg voor een meer inclusieve toekomst.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Sociaal Bewijs Sectie -->
+        <section class="py-20 text-center">
+            <div class="max-w-3xl mx-auto">
+                 <p class="text-gray-500 font-medium">ECHTE RESULTATEN</p>
+                <blockquote class="text-3xl font-bold italic text-gray-800 mt-4">
+                    "Jullie bootcamp heeft letterlijk mijn leven veranderd! Het opende kansen die ik niet kende en versnelde mijn reis om mijn bedrijf op te schalen met minstens 3 jaar."
+                </blockquote>
+                <p class="mt-6 font-semibold text-gray-700">- Een Eerdere Deelnemer</p>
+            </div>
+        </section>
+
+         <!-- Wat is het addertje? Sectie -->
+        <section class="py-20 bg-primary/30 rounded-3xl">
+             <div class="max-w-3xl mx-auto text-center">
+                <h3 class="section-title mb-4">Wat is het Addertje Onder Het Gras? Laten We Eerlijk Zijn.</h3>
+                <p class="text-lg text-gray-700 mb-4">Je hebt gelijk dat je sceptisch bent. Het is geen magie. Je krijgt niet in één ochtend een 100% perfecte AI-kloon. Na de workshop zal jouw AI-assistent een nauwkeurigheid hebben van ongeveer 67%.</p>
+                <p class="text-lg text-gray-700">Net als een nieuwe werknemer heeft deze een leercurve. **Maar het cruciale verschil is dit: je vertrekt met de exacte kennis HOE je deze traint naar 100% tevredenheid.** Je begint met een directe overwinning en bouwt toe naar perfectie. Dat is de essentiële vaardigheid die je leert.</p>
+            </div>
+        </section>
+
+        <!-- Laatste CTA -->
+        <section class="py-24 text-center">
+            <h3 class="text-4xl md:text-5xl font-extrabold tracking-tighter max-w-2xl mx-auto">Klaar om Je Tijd en Focus Terug te Winnen?</h3>
+            <p class="text-lg text-gray-600 max-w-2xl mx-auto mt-4 mb-8">Stop met je inbox jouw dag te laten bepalen. Deze halve dag workshop is de meest waardevolle investering die je dit jaar kunt doen in je productiviteit. Plaatsen zijn extreem beperkt om persoonlijke aandacht te garanderen.</p>
+             <a href="https://codetochange.eu/sign-up-for-build-your-own-chatbot-workshop/" target="_blank" class="btn-primary text-xl font-bold py-4 px-12 rounded-lg inline-block">
+                Ja! Ik Wil Mijn Focustijd Nu Terug
+            </a>
+            <p class="mt-4 text-sm text-gray-500">
+                <span class="strikethrough-text">Normale Prijs: €700,- incl. BTW</span>
+                <span class="font-bold">Early bird korting: €500,- incl. BTW</span>
+            </p>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-800 text-white mt-16">
+        <div class="container mx-auto px-6 py-8 text-center text-sm">
+            <p>&copy; 2025 Code to Change. Alle rechten voorbehouden.</p>
+            <p class="text-gray-400 mt-2">Een workshop ontworpen om je meest waardevolle bezit terug te geven: jouw tijd.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const ctx = document.getElementById('timeSplitChart').getContext('2d');
+            const timeSplitChart = new Chart(ctx, {
+                type: 'doughnut',
+                data: {
+                    labels: ['Administratieve & Repetitieve Taken', 'Hoogwaardig Strategisch Werk'],
+                    datasets: [{
+                        label: 'Verdeling Werkdag',
+                        data: [70, 30], // Vertegenwoordigt 70% admin, 30% strategisch
+                        backgroundColor: [
+                            '#EF4444', // Rood/Oranje voor het pijnpunt (repetitieve taken)
+                            '#60A5FA'  // Kalmerend Blauw voor contrast (strategisch werk)
+                        ],
+                        borderColor: [
+                            '#FAFAFA',
+                            '#FAFAFA'
+                        ],
+                        borderWidth: 4
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    cutout: '70%',
+                    plugins: {
+                        legend: {
+                            position: 'bottom',
+                             labels: {
+                                color: '#1F2937',
+                                font: {
+                                    size: 14
+                                }
+                            }
+                        },
+                        tooltip: {
+                            callbacks: {
+                                label: function(context) {
+                                    let label = context.label || '';
+                                    if (label) {
+                                        label += ': ';
+                                    }
+                                    if (context.parsed !== null) {
+                                        label += context.parsed + '% van je tijd';
+                                    }
+                                    return label;
+                                }
+                            }
+                        }
+                    }
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
